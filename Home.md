@@ -12,3 +12,4 @@ If save, morale of own buffalo increase
 
 If not, morale drop
 
+Each stage boss have specific requirements before can challenge (number of buffalo saved, number of wins)
