@@ -1,6 +1,8 @@
 Draft idea:
 
-Take good care of your own buffalo
+Take good care of your own buffalo (food, clean, exercise)
+
+Assign buffalo to jobs for regular income
 
 Beat evil buffalo owner around the map
 
